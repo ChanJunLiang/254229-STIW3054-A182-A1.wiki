@@ -13,3 +13,8 @@ Part3
 Error message(when user input anything other than numbers)
 ![Part4](https://user-images.githubusercontent.com/37323892/54022609-d807c600-41cd-11e9-8b12-535b077fe8af.JPG)
 
+UML Class Diagram
+
+![Part5](https://user-images.githubusercontent.com/37323892/54023087-04701200-41cf-11e9-96d7-d60ff08092f4.jpg)
+
+
