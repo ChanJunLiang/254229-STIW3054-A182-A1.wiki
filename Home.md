@@ -1,13 +1,11 @@
 Youtube Link :[youtube](https://www.youtube.com/watch?v=rmkjaFgFPaU&t=1s)
 
 Output of the program:
-part1
+
 ![Part1](https://user-images.githubusercontent.com/37323892/54022593-cfaf8b00-41cd-11e9-985a-e68f00c80208.JPG)
 
-part2
 ![Part2](https://user-images.githubusercontent.com/37323892/54022603-d4743f00-41cd-11e9-8e02-0f1617a68e34.JPG)
 
-Part3
 ![Part3](https://user-images.githubusercontent.com/37323892/54022606-d6d69900-41cd-11e9-9fcf-e085e99d7835.JPG)
 
 Error message(when user input anything other than numbers)
