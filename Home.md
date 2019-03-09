@@ -25,9 +25,12 @@ https://github.com/STIW3054-A182/Assignments/blob/master/carroll2005.pdf
 
 3. edu4android(2013), Java development for beginners 16. ObjectAid UML plugin for Eclipse. Installation https://www.youtube.com/watch?v=W5JAPBMxCp0
 
-4. Programming Simplified, using multiple class in JAVA, retrieved from : https://www.programmingsimplified.com/java/source-code/java-program-multiple-classes
+4. GeelsforGeeks, Types of Exception in Java with Examples
+https://www.geeksforgeeks.org/types-of-exception-in-java-with-examples/
 
-5. sourceforge, Metric 1.3.6 on eclipse, getting start 
+5. Programming Simplified, using multiple class in JAVA, retrieved from : https://www.programmingsimplified.com/java/source-code/java-program-multiple-classes
+
+6. sourceforge, Metric 1.3.6 on eclipse, getting start 
 http://metrics.sourceforge.net/
 
 
